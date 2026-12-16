@@ -210,3 +210,4 @@ __marimo__/
 *.csv
 credential*
 token*
+.DS_Store
